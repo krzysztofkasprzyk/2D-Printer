@@ -1,5 +1,16 @@
-# 2D-Printer
-Project of 2D printer based on Arduino and engines.
+# Arduino pen plotter · From G-code to paper
+
+An Arduino-based XY plotter reproduces vector paths by moving a drawing tool along two axes. This repository brings together the electronics, controller code, machine settings and sample jobs.
+
+## Explore the build
+
+1. Start with the [wiring diagram](docs/schemat_drukarka2D.jpg) and [project presentation](docs/Presentation%20for%20AGH.pptx).
+2. Inspect the [firmware archive](firmware/) and [plotter settings](config/).
+3. Preview [AGH.nc](examples/AGH.nc) or another [sample path](examples/) in a G-code viewer. Check travel limits, origin and scale before connecting the motors.
+
+The [tools folder](tools/) retains the original Windows installer.
+
+## Project photos and diagrams
 
 ![image](https://github.com/kkkasprzyk/2D-Printer/assets/56090710/8b1a6074-8e1c-4c65-9834-6e07178364bf)
 
