@@ -1,6 +1,12 @@
-# Arduino pen plotter · From G-code to paper
+# XY Pen Plotter · Arduino Motion Control
 
 An Arduino-based XY plotter reproduces vector paths by moving a drawing tool along two axes. This repository brings together the electronics, controller code, machine settings and sample jobs.
+
+**Technology stack** · Arduino, GRBL-Plotter, G-code, INI machine settings
+
+## How it works
+
+Each drawing is a sequence of coordinates and movement commands. The plotter software sends the path to the controller, which drives the axes. Start with a preview of a sample drawing to understand the path before adjusting the machine settings.
 
 ## Explore the build
 
